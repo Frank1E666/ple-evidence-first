@@ -1,0 +1,4 @@
+name: evidence-first-delivery
+model_api: google-cloud/glm-5.2
+install: 'uv venv --python 3.12.13 /opt/harness/venv && uv pip install --python /opt/harness/venv/bin/python --only-binary :all: --require-hashes -r {src}/requirements.lock'
+serve: /opt/harness/venv/bin/python {src}/serve.py
