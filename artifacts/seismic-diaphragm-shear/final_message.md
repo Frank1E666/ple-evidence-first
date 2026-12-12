@@ -1,0 +1,1 @@
+The checkpoint requires building now. I have enough engineering data. Let me write a comprehensive build script that computes everything and writes all 5 files + zip.
