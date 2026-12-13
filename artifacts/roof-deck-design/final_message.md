@@ -1,0 +1,1 @@
+Output structure verified: /filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip. Content not independently graded.

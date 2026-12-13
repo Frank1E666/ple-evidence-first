@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-13T10:23:53Z",
+  "harness": {
+    "name": "evidence-first-delivery",
+    "model_api": "google-cloud/glm-5.2",
+    "tree": "19a91e1c0cfe51aae22338ccf533a7cdcdd4675ba43d1f895c389d0000d42392",
+    "files": {
+      "LICENSE": "100644 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "NOTICE.md": "100644 c4f4b799ba441518ea06f0c165888e2931eb55d4",
+      "call_budget.py": "100644 8eabce093dffb688728182a60e4932e43d777058",
+      "deliverables.py": "100644 a6d2e02f2953ebd4893fef0f7936c695458f1697",
+      "harness.py": "100644 15e4b8b740223890ad22a3bece28bf1cfb08878a",
+      "image_tools.py": "100644 49802c2907e995bdc3b48318ccf8e90b1e889c56",
+      "materials.py": "100644 2ca4474bb69d044767160020e36b56945bc5bd04",
+      "mcp_tools.py": "100644 e1b3d927fc60c06d2f552375a385e82b4fb2d651",
+      "office.py": "100644 17a8798a79b0b0aa384e41637bcc55ec23e5b272",
+      "request_budget.py": "100644 0def9e1635e6935e85c68349c99d5a86dfd6109a",
+      "requirements.lock": "100644 b97907407e2a4edadaf632c82bbf93b026cd723e",
+      "requirements.txt": "100644 13ba6dbe5a230d71da63dd42ee49e86f580056dc",
+      "serve.py": "100644 49a4bbce46b7eb118458385d6c7980cbfb18cb30",
+      "submission.yaml": "100644 a73ef569612bdcf4e846a1c13d74d1a893acbf35",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
+    },
+    "commit": "31692fbb12b5e7faf408129470db3bcbeabdc539",
+    "dirty": false
+  },
+  "tasks": {
+    "seismic-diaphragm-shear": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "solve-out",
+      "trial": "seismic-diaphragm-shear__4x6Lr77",
+      "ended": "ok",
+      "reward": 0.157983,
+      "tree": "19a91e1c0cfe51aae22338ccf533a7cdcdd4675ba43d1f895c389d0000d42392",
+      "files": {
+        "filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip": "a69f13b89a7ce2092fd2334decfd991950a993aa"
+      },
+      "final_message": "c4382dd813527eb0fc117969a06c3daa91f62a75",
+      "deleted": [],
+      "skipped": []
+    },
+    "roof-deck-design": {
+      "run": "solve-out",
+      "trial": "roof-deck-design__zncsukz",
+      "ended": "ok",
+      "reward": 0.104762,
+      "tree": "19a91e1c0cfe51aae22338ccf533a7cdcdd4675ba43d1f895c389d0000d42392",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip": "599fc8e0aeefd89ad12bb92aa774f259cce922d3"
+      },
+      "final_message": "a609df06571e87d5dc98738a6b601e517047c67f",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}
